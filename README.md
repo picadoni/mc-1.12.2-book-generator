@@ -8,6 +8,13 @@ A fully autonomous, offline-ready web constructor designed to convert formatted 
 
 ---
 
+### 📋 Unscheduled Update (v1.1.0)
+* **Added Korean Localization (`🇰🇷 한국어`):** Full translation of the interface, cheat sheet, and guides for the Korean community.
+* **One-Click Command Copy:** Added the ability to quickly copy `/function books:generate_books` directly from the cheat sheet and the integration modal.
+* **Localization Fixes:** Translated the remaining color palette elements and modal buttons across all language versions.
+
+---
+
 ### 📋 Features & Version History (v1.0.0 / Final Release)
 
 *Written in just one night, this project includes a rich set of features:*
