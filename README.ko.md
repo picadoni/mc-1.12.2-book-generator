@@ -1,6 +1,6 @@
 언어 선택 / Language Selection: 🇷🇺 [Русский](README.ru.md) | 🇬🇧 [English](README.md) | 🇨🇳 [中文](README.zh.md) | 🇯🇵 [日本語](README.ja.md) | 🇰🇷 [한국어](README.ko.md)
 
-🌐 **[온라인에서 생성기 실행하기]((https://picadoni.github.io/mc-1.12.2-book-generator/))**
+🌐 **[온라인에서 생성기 실행하기](https://picadoni.github.io/mc-1.12.2-book-generator/)**
 
 인터넷 연결 없이도 작동하는 완전 오프라인 웹 도구로, 형식에 맞춰 작성된 텍스트를 마인크래프트 실행 스크립트(`.mcfunction`)로 변환해 줍니다. 단 한 번의 명령어 실행으로 여러 권의 게임 내 책(다중 페이지 포함)을 대량으로 생성할 수 있습니다.
 
