@@ -2,6 +2,8 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 
 🌐 **[オンラインでジェネレーターを起動する (Launch Online)](https://picadoni.github.io/mc-1.12.2-book-generator/)**
 
+youtube video - https://youtu.be/oVVk-9oLNvY
+
 # Minecraft 1.12.2 複数ページ本ジェネレーター
 ---
 
