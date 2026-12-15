@@ -9,7 +9,6 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 フォーマットされたテキスト行を、カスタムの複数ページ本をゲーム内で大量に生成するための実行可能な Minecraft `.mcfunction` スクリプトに変換するために設計された専用のウェブツールです。
 
 youtube video - https://youtu.be/oVVk-9oLNvY
-
 ---
 
 ### 📋 臨時アップデート (v1.1.0)
