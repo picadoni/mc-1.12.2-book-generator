@@ -2,13 +2,14 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 
 🌐 **[オンラインでジェネレーターを起動する (Launch Online)](https://picadoni.github.io/mc-1.12.2-book-generator/)**
 
+# Minecraft 1.12.2 複数ページ本ジェネレーター
+
 わずか1つのコマンドを実行するだけで、一度に多くの本を生成できる .mcfunction スクリプト作成用完全独立ツール。
 
 フォーマットされたテキスト行を、カスタムの複数ページ本をゲーム内で大量に生成するための実行可能な Minecraft `.mcfunction` スクリプトに変換するために設計された専用のウェブツールです。
 
 youtube video - https://youtu.be/oVVk-9oLNvY
 
-# Minecraft 1.12.2 複数ページ本ジェネレーター
 ---
 
 ### 📋 臨時アップデート (v1.1.0)
