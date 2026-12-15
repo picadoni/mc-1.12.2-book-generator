@@ -2,6 +2,8 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 
 🌐 **[在线运行生成器 (Launch Online)](https://picadoni.github.io/mc-1.12.2-book-generator/)**
 
+youtube video - https://youtu.be/oVVk-9oLNvY
+
 # Minecraft 1.12.2 多页书籍生成器
 ---
 ### 📋 计划外更新 (v1.1.0)
