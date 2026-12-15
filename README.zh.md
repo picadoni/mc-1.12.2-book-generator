@@ -9,7 +9,6 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 这是一个专门的网页工具，旨在将格式化的文本行转换为可执行的 Minecraft `.mcfunction` 脚本，以便批量生成自定义的多页游戏内书籍。
 
 youtube video - https://youtu.be/oVVk-9oLNvY
-
 ---
 ### 📋 计划外更新 (v1.1.0)
 * **新增韩语本地化 (`🇰🇷 한국어`)：** 为韩语社区完整翻译了界面、速查表和导入指南。
