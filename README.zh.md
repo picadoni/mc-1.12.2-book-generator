@@ -2,6 +2,10 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 
 🌐 **[在线运行生成器 (Launch Online)](https://picadoni.github.io/mc-1.12.2-book-generator/)**
 
+一个完全独立的工具，用于创建 .mcfunction 脚本，只需执行一条指令即可批量生成多本游戏内书籍。
+
+这是一个专门的网页工具，旨在将格式化的文本行转换为可执行的 Minecraft `.mcfunction` 脚本，以便批量生成自定义的多页游戏内书籍。
+
 youtube video - https://youtu.be/oVVk-9oLNvY
 
 # Minecraft 1.12.2 多页书籍生成器
@@ -34,9 +38,7 @@ youtube video - https://youtu.be/oVVk-9oLNvY
 ---
 
 
-一个完全独立的工具，用于创建 .mcfunction 脚本，只需执行一条指令即可批量生成多本游戏内书籍。
 
-这是一个专门的网页工具，旨在将格式化的文本行转换为可执行的 Minecraft `.mcfunction` 脚本，以便批量生成自定义的多页游戏内书籍。
 
 > 🖥️ **完全离线与自主：** 您可以将此项目下载到本地电脑上，并在任何浏览器中直接运行，**无需连接互联网**。享受绝对的自由，完全不依赖任何第三方服务器或托管！
 
