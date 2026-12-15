@@ -6,6 +6,7 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 
 A fully autonomous, offline-ready web constructor designed to convert formatted text lines into executable Minecraft `.mcfunction` scripts. With this tool, you can mass-spawn custom, multi-page in-game books using just **a single command**.
 
+youtube video - https://youtu.be/oVVk-9oLNvY
 ---
 
 ### 📋 Unscheduled Update (v1.1.0)
