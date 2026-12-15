@@ -2,11 +2,12 @@ Language Selection / Выбор языка: 🇷🇺 [Русский](README.ru.
 
 🌐 **[Launch Generator Online](https://picadoni.github.io/mc-1.12.2-book-generator/)**
 
+# Minecraft 1.12.2 Multi-Page Book Generator
+
 A fully autonomous, offline-ready web constructor designed to convert formatted text lines into executable Minecraft `.mcfunction` scripts. With this tool, you can mass-spawn custom, multi-page in-game books using just **a single command**.
 
 youtube video - https://youtu.be/oVVk-9oLNvY
 
-# Minecraft 1.12.2 Multi-Page Book Generator
 ---
 
 ### 📋 Unscheduled Update (v1.1.0)
